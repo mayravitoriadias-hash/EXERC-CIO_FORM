@@ -1,0 +1,108 @@
+body{
+     font-family: "Poiret One", sans-serif;
+}
+.container {
+  background-image: url("../img/abstract-gradient-background-with-grain-texture.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  position: relative;
+  padding: 50px;
+}
+.form-div {
+  display: flex;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 50px;
+  border-radius: 30px;
+  border: 1px solid rgba(162, 0, 95, 0.5);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+}
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  color: white;
+}
+label {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+input {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid rgba(87, 6, 86, 0.3);
+  border-radius: 30px;
+  background-color: rgba(87, 6, 86, 0.1);
+  color: white;
+  font-size: 16px;
+  outline: none;
+   font-family: "Poiret One", sans-serif;
+}
+input::placeholder {
+    color: rgba(140, 124, 139, 0.9);
+    font-style: italic;
+    font-size: 14px;
+}
+
+textarea::placeholder {
+    color:  rgba(197, 180, 197, 0.9);
+    font-style: italic;
+    font-size: 14px;
+}
+select {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid rgba(87, 6, 86, 0.3);
+  border-radius: 30px;
+  background-color: rgba(87, 6, 86, 0.1);
+  color: white;
+  font-size: 16px;
+  outline: none;
+   font-family: "Poiret One", sans-serif;
+}
+select::placeholder {
+    color: rgba(166, 143, 165, 0.7);
+    font-style: italic;
+    font-size: 14px;
+}
+button {
+  padding: 15px;
+  border: 1px solid rgba(87, 6, 86, 0.3);
+  border-radius: 30px;
+  background-color: rgba(87, 6, 86, 0.991);
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+   font-family: "Poiret One", sans-serif;
+   font-weight: bold;
+}
+
+button:hover {
+  background:linear-gradient(135deg, rgba(87, 6, 86, 0.7)0%, rgba(167, 7, 71, 0.7)100%);
+  scale: 1.1;
+}
+
+.textarea {
+    height: 100px;
+}
+.forminside {
+  display: flex;
+}
+
+.f1, .f2 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-right: 10px;
+}
